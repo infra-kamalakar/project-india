@@ -1,4 +1,4 @@
-const API = "http://localhost:5000/api";
+const API = "https://project-india-1.onrender.com/";
 
 function loadIdeas() {
   fetch(`${API}/ideas`).then(r => r.json()).then(renderIdeas);
